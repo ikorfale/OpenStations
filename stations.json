@@ -914,7 +914,7 @@
       "bitrate": 154,
       "codec": "hls",
       "homepage": "https://www.obs.co.kr/radio/",
-      "artworkURL": "https://www.obs.co.kr/renewal/assets/img/radio/icon_logo.png",
+      "artworkURL": "https://www.obsnews.co.kr/image/logo/snslogo_20210106043927.png",
       "restricted": true,
       "restrictedReason": "Terms not verified (the broadcaster's terms could not be read or were not found). Action: read its terms of use or get its permission, then unflag."
     },
